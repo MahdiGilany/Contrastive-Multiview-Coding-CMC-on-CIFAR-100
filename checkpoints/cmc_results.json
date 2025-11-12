@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2025-10-21 20:41:06",
+    "name": "cmc_v1v2v3v4_sym",
+    "views": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "K": 4,
+    "epochs": 5,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "temperature": 0.07,
+    "batch_size": 32,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 3.2083676606416702
+      },
+      {
+        "epoch": 2,
+        "loss": 2.4255399741232395
+      },
+      {
+        "epoch": 3,
+        "loss": 1.8357775136828423
+      },
+      {
+        "epoch": 4,
+        "loss": 1.4785262048244476
+      },
+      {
+        "epoch": 5,
+        "loss": 1.3496390171349049
+      }
+    ],
+    "checkpoints": [
+      "./checkpoints\\cmc_v1v2v3v4_sym_view1_k4.pt",
+      "./checkpoints\\cmc_v1v2v3v4_sym_view2_k4.pt",
+      "./checkpoints\\cmc_v1v2v3v4_sym_view3_k4.pt",
+      "./checkpoints\\cmc_v1v2v3v4_sym_view4_k4.pt"
+    ]
+  },
+  {
+    "timestamp": "2025-10-21 22:16:06",
+    "name": "cmc_v1v2v3_sym",
+    "views": [
+      1,
+      2,
+      3
+    ],
+    "K": 3,
+    "epochs": 5,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "temperature": 0.07,
+    "batch_size": 32,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 3.196696400642395
+      },
+      {
+        "epoch": 2,
+        "loss": 2.4429954141378403
+      },
+      {
+        "epoch": 3,
+        "loss": 2.101717986166477
+      },
+      {
+        "epoch": 4,
+        "loss": 1.8866687808185816
+      },
+      {
+        "epoch": 5,
+        "loss": 1.802033906802535
+      }
+    ],
+    "checkpoints": [
+      "./checkpoints\\cmc_v1v2v3_sym_view1_k3.pt",
+      "./checkpoints\\cmc_v1v2v3_sym_view2_k3.pt",
+      "./checkpoints\\cmc_v1v2v3_sym_view3_k3.pt"
+    ]
+  },
+  {
+    "timestamp": "2025-10-21 22:26:22",
+    "name": "cmc_v1v2_sym",
+    "views": [
+      1,
+      2
+    ],
+    "K": 2,
+    "epochs": 5,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "temperature": 0.07,
+    "batch_size": 32,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 3.124977834522724
+      },
+      {
+        "epoch": 2,
+        "loss": 2.3671754263341427
+      },
+      {
+        "epoch": 3,
+        "loss": 1.9948587343096733
+      },
+      {
+        "epoch": 4,
+        "loss": 1.7848433293402195
+      },
+      {
+        "epoch": 5,
+        "loss": 1.6967768985778093
+      }
+    ],
+    "checkpoints": [
+      "./checkpoints\\cmc_v1v2_sym_view1_k2.pt",
+      "./checkpoints\\cmc_v1v2_sym_view2_k2.pt"
+    ]
+  }
+]
